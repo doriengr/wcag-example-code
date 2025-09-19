@@ -1,18 +1,18 @@
 .disclosure__button {
     background-color: var(--color-100);
     border: 1px solid var(--color-300);
-    padding: 1rem;
-    border-radius: 1rem;
+    padding: var(--spacing-default);
+    border-radius: var(--fixed-spacing-default);
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 2rem;
+    gap: var(--fixed-spacing-2x-large);
     width: 100%;
     text-align: left;
 }
 
 .disclosure.disclosure--open .disclosure__button {
-    border-radius: 1rem 1rem 0 0;
+    border-radius: var(--fixed-spacing-default) var(--fixed-spacing-default) 0 0;
     border-bottom: 0;
     padding-bottom: 0;
 }
@@ -22,8 +22,8 @@
 }
 
 .disclosure__icon {
-    width: 1.5rem;
-    height: 1.5rem;
+    width: var(--spacing-x-large);
+    height: var(--spacing-x-large);
 }
 
 .disclosure.disclosure--open .disclosure__icon {
@@ -35,7 +35,7 @@
     border: 1px solid var(--color-300);
     border-top: 0;
     padding: 1rem;
-    border-radius: 0 0 1rem 1rem;
+    border-radius: 0 0 var(--fixed-spacing-default) var(--fixed-spacing-default);
     display: none;
 }
 

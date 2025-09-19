@@ -20,4 +20,24 @@
     --color-700: oklch(44.2% 0.017 285.786);
     --color-800: oklch(37% 0.013 285.805);
     --color-900: oklch(27.4% 0.006 286.033);
+
+    --spacing-small: 0.5rem;
+    --spacing-default: 1rem;
+    --spacing-large: 1.25rem;
+    --spacing-x-large: 1.5rem;
+    --spacing-2x-large: 2rem;
+
+    --fixed-spacing-small: 8px;
+    --fixed-spacing-default: 16px;
+    --fixed-spacing-large: 20px;
+    --fixed-spacing-x-large: 24px;
+    --fixed-spacing-2x-large: 32px;
+
+    --fixed-spacing-sections: 64px;
+}
+
+@media (min-width: 48rem) {
+   :root {
+       --fixed-spacing-sections: 84px;
+   }
 }

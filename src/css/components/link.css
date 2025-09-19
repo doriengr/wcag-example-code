@@ -1,13 +1,13 @@
 .link {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: var(--fixed-spacing-small);
     transition: all 200ms ease-out;
 }
 
 .link__icon {
-    width: 2rem;
-    height: 2rem;
+    width: var(--spacing-large);
+    height: var(--spacing-large);
     transition: all 200ms ease-out;
 }
 

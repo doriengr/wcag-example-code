@@ -1,5 +1,5 @@
 .section {
-    padding: 3rem 0;
+    padding: var(--fixed-spacing-sections) 0;
 }
 
 .section.section--narow {
@@ -19,14 +19,14 @@
 }
 
 .section__headline {
-    margin-bottom: 2rem;
+    margin-bottom: var(--spacing-2x-large);
 }
 
 .section__list {
     display: grid;
     width: 100%;
     grid-template-columns: 1fr;
-    gap: 1rem;
+    gap: var(--fixed-spacing-default);
 }
 
 .section__list.section__list--grid {
@@ -37,22 +37,22 @@
     display: grid;
     width: 100%;
     grid-template-columns: repeat(auto-fit, minmax(max(400px, 100% / 3), 1fr));
-    gap: 4rem;
+    gap: var(--fixed-spacing-2x-large) calc(var(--fixed-spacing-default) * 4);
     align-items: center;
 }
 
 .section__image {
-    border-radius: 1rem;
+    border-radius: var(--fixed-spacing-default);
 }
 
 .section__text .section__headline {
-    margin-bottom: 1rem;
+    margin-bottom: var(--spacing-default);
 }
 
 .section__text p {
-    margin-bottom: 1rem;
+    margin-bottom: var(--spacing-default);
 }
 
 .section__text p:last-of-type {
-    margin-bottom: 0rem;
+    margin-bottom: 0;
 }

@@ -1,8 +1,8 @@
 .button {
     background-color: var(--color-800);
     color: var(--color-100);
-    padding: 0.5rem 1rem;
-    border-radius: 1.5rem;
+    padding: var(--spacing-small) var(--spacing-default);
+    border-radius: var(--fixed-spacing-large);
     transition: all 200ms ease-in-out;
     max-width: max-content;
 }

@@ -5,7 +5,7 @@
     max-width: 80rem;
     width: 90%;
     margin: 0 auto;
-    padding: 1.5rem 0;
+    padding: var(--spacing-x-large) 0;
     border-bottom: 1px solid var(--color-400);
 }
 
@@ -13,30 +13,31 @@
     display: flex;
     align-items: center;
     flex-direction: row;
-    gap: 0.5rem;
+    gap: var(--fixed-spacing-small);
 }
 
 .header-logo__icon {
-    width: 2rem;
-    height: 2rem;
+    width: var(--spacing-2x-large);
+    height: var(--spacing-2x-large);
 }
 
 .header-logo__label {
-    font-size: 1.125rem;
+    font-size: var(--spacing-large);
 }
 
 .header-button {
     display: flex;
     flex-direction: row;
-    gap: 0.5rem;
+    gap: var(--fixed-spacing-small);
     cursor: pointer;
+    background-color: transparent;
 }
 
 .header-button__icon {
-    width: 2rem;
-    height: 2rem;
+    width: var(--spacing-2x-large);
+    height: var(--spacing-2x-large);
 }
 
 .header-button__label {
-    font-size: 1.25rem;
+    font-size: var(--spacing-large);
 }

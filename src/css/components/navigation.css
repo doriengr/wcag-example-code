@@ -6,7 +6,7 @@
     background-color: var(--color-800);
     width: 90%;
     max-width: 30rem;
-    border-radius: 1rem 0 0 1rem;
+    border-radius: var(--fixed-spacing-default) 0 0 var(--fixed-spacing-default);
     transition: all 200ms ease-out;
     z-index: 900;
 }
@@ -25,22 +25,23 @@
     display: flex;
     align-items: center;
     justify-content: end;
-    padding: 1.5rem 0;
+    padding: var(--spacing-large) 0;
     color: var(--color-100);
 }
 
 .navigation__close {
-    width: 2rem;
-    height: 2rem;
+    width: var(--spacing-2x-large);
+    height: var(--spacing-2x-large);
+    background-color: transparent;
 }
 
 .navigation__list {
-    font-size: 1.25rem;
+    font-size: var(--spacing-large);
     display: flex;
     flex-direction: column;
-    gap: 1.5rem;
+    gap: var(--fixed-spacing-large);
 }
 
 .navigation__list .link {
-    color: #F3EEE9;
+    color: var(--color-100);
 }
