@@ -1,0 +1,16 @@
+.link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 200ms ease-out;
+}
+
+.link__icon {
+    width: 2rem;
+    height: 2rem;
+    transition: all 200ms ease-out;
+}
+
+.link:hover .link__icon {
+    transform: translate(0.25rem);
+}

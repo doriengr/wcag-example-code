@@ -1,0 +1,18 @@
+.teaser {
+    padding: 1rem;
+    border: 1px solid var(--color-400);
+    background-color: var(--color-200);
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.teaser__headline {
+    font-weight: 500;
+    font-size: 1.25rem;
+}
+
+.teaser .link {
+    color: var(--color-600);
+}

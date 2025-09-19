@@ -1,0 +1,46 @@
+.navigation {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    bottom: 0;
+    background-color: var(--color-800);
+    width: 90%;
+    max-width: 30rem;
+    border-radius: 1rem 0 0 1rem;
+    transition: all 200ms ease-out;
+    z-index: 900;
+}
+
+.navigation.navigation--open {
+    display: block;
+    right: 0;
+}
+
+.navigation__wrapper {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.navigation__header {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding: 1.5rem 0;
+    color: var(--color-100);
+}
+
+.navigation__close {
+    width: 2rem;
+    height: 2rem;
+}
+
+.navigation__list {
+    font-size: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.navigation__list .link {
+    color: #F3EEE9;
+}

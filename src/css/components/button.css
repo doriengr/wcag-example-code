@@ -1,0 +1,12 @@
+.button {
+    background-color: var(--color-800);
+    color: var(--color-100);
+    padding: 0.5rem 1rem;
+    border-radius: 1.5rem;
+    transition: all 200ms ease-in-out;
+    max-width: max-content;
+}
+
+.button:hover {
+    background-color: var(--color-700);
+}
