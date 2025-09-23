@@ -8,6 +8,7 @@
 @import "components/navigation.css";
 @import "components/reset.css";
 @import "components/section.css";
+@import "components/tablist.css";
 @import "components/teaser.css";
 
 :root {

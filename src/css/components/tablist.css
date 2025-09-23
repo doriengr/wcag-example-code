@@ -1,0 +1,25 @@
+.tablist__nagivation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--fixed-spacing-small);
+}
+
+.tablist__list {
+    max-width: 50rem;
+    margin: 0 auto;
+}
+
+.tablist__list-item {
+    display: none;
+    padding: var(--spacing-default);
+    border: 1px solid var(--color-400);
+    background-color: var(--color-200);
+    border-radius: var(--fixed-spacing-default);
+    flex-direction: column;
+    gap: var(--spacing-small);
+}
+
+.tablist__list-item.tablist__list-item--active {
+    display: flex;
+}

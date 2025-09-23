@@ -2,7 +2,7 @@
     padding: var(--fixed-spacing-sections) 0;
 }
 
-.section.section--narow {
+.section.section--narrow {
     max-width: 80rem;
     width: 90%;
     margin: 0 auto; 
@@ -20,6 +20,10 @@
 
 .section__headline {
     margin-bottom: var(--spacing-2x-large);
+}
+
+.section__headline.section__headline--center {
+    text-align: center;
 }
 
 .section__list {

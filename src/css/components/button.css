@@ -1,12 +1,25 @@
 .button {
     background-color: var(--color-800);
+    border: 2px solid var(--color-800);
     color: var(--color-100);
     padding: var(--spacing-small) var(--spacing-default);
     border-radius: var(--fixed-spacing-large);
     transition: all 200ms ease-in-out;
     max-width: max-content;
+    font-weight: 500;
 }
 
 .button:hover {
     background-color: var(--color-700);
+}
+
+.button.button--secondary {
+    background-color: transparent;
+    border: 2px solid var(--color-800);
+    color: var(--color-800);
+}
+
+.button.button--secondary:hover {
+    background-color: var(--color-800);
+    color: var(--color-100);
 }
