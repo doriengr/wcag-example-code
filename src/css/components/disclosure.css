@@ -1,6 +1,6 @@
 .disclosure__button {
-    background-color: var(--color-100);
-    border: 1px solid var(--color-300);
+    background-color: var(--color-grey-100);
+    border: 1px solid var(--color-grey-300);
     padding: var(--spacing-default);
     border-radius: var(--fixed-spacing-default);
     display: flex;
@@ -24,6 +24,7 @@
 .disclosure__icon {
     width: var(--spacing-x-large);
     height: var(--spacing-x-large);
+    color: var(--color-indigo-900);
 }
 
 .disclosure.disclosure--open .disclosure__icon {
@@ -31,8 +32,8 @@
 }
 
 .disclosure__panel {
-    background-color: var(--color-100);
-    border: 1px solid var(--color-300);
+    background-color: var(--color-grey-100);
+    border: 1px solid var(--color-grey-300);
     border-top: 0;
     padding: 1rem;
     border-radius: 0 0 var(--fixed-spacing-default) var(--fixed-spacing-default);

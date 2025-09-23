@@ -9,7 +9,7 @@
 }
 
 .section.section--dark {
-    background-color: var(--color-300);
+    background-color: var(--color-grey-200);
 }
 
 .section__wrapper {

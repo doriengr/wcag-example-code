@@ -1,7 +1,7 @@
 .button {
-    background-color: var(--color-800);
-    border: 2px solid var(--color-800);
-    color: var(--color-100);
+    background-color: var(--color-indigo-900);
+    border: 2px solid var(--color-indigo-900);
+    color: var(--color-grey-100);
     padding: var(--spacing-small) var(--spacing-default);
     border-radius: var(--fixed-spacing-large);
     transition: all 200ms ease-in-out;
@@ -10,16 +10,17 @@
 }
 
 .button:hover {
-    background-color: var(--color-700);
+    background-color: var(--color-indigo-800);
+    border: 2px solid var(--color-indigo-800);
 }
 
 .button.button--secondary {
-    background-color: var(--color-100);
-    border: 2px solid var(--color-800);
-    color: var(--color-800);
+    background-color: transparent;
+    border: 2px solid var(--color-indigo-900);
+    color: var(--color-indigo-900);
 }
 
 .button.button--secondary:hover {
-    background-color: var(--color-800);
-    color: var(--color-100);
+    background-color: var(--color-indigo-900);
+    color: var(--color-grey-100);
 }
