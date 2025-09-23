@@ -238,56 +238,68 @@
                 </ul>
             </div>
         </section>
-        <section class="section section--narrow">
-            <h2 class="section__headline section__headline--center">Unsere Standorte</h2>
-            <ul class="tablist__nagivation">
-                <li><button class="button button--full">Flensburg</button></li>
-                <li><button class="button button--full button--secondary">Hamburg</button></li>
-                <li><button class="button button--full button--secondary">Berlin</button></li>
-            </ul>
-            <ul class="tablist__list">
-                <li class="tablist__list-item tablist__list-item--active">
-                    <h3>Standort: Flensburg</h3>
-                    <p>
-                        Minim nisi culpa fugiat nisi aliqua esse. 
-                        Qui aliquip sit mollit cillum proident incididunt dolore ex. 
-                        Culpa ex in veniam excepteur exercitation esse esse incididunt nulla non cillum eiusmod. 
-                        Deserunt laborum mollit mollit aliqua enim. Aute laborum est reprehenderit ipsum laboris est ea eiusmod. 
-                        Excepteur reprehenderit aliquip ex pariatur eu quis elit aliqua eu ex incididunt id duis.
-                    </p>
-                    <address>
-                        Musterstraße 41
-                        24937 Flensburg
-                    </address>
-                </li>
-                <li class="tablist__list-item">
-                    <h3>Standort: Hamburg</h3>
-                    <p>
-                        Minim nisi culpa fugiat nisi aliqua esse. 
-                        Qui aliquip sit mollit cillum proident incididunt dolore ex. 
-                        Culpa ex in veniam excepteur exercitation esse esse incididunt nulla non cillum eiusmod. 
-                    </p>
-                    <address>
-                        Musterstraße 50
-                        223344 Hamburg
-                    </address>
-                </li>
-                <li class="tablist__list-item">
-                    <h3>Standort: Berlin</h3>
-                    <p>
-                        Consequat nulla adipisicing dolor aliquip. 
-                        Enim sunt mollit eu proident fugiat. Elit consectetur laborum nisi laboris labore.
-                        Dolore id deserunt qui esse. Dolore deserunt id aliquip aliqua.
-                        Cupidatat laboris cupidatat tempor dolor ea velit aliqua est nisi nostrud do.
-                        Irure dolore consequat non dolor amet voluptate ea labore sunt elit. 
-                        Labore dolor Lorem est deserunt veniam commodo sit magna nostrud ea amet occaecat amet adipisicing.
-                    </p>
-                    <address>
-                        Musterstraße 10
-                        443322 Berlin
-                    </address>
-                </li>
-            </ul>
+        <section class="section">
+            <article class="section__wrapper">
+                <h2 class="section__headline">Statistiken zur Barrierefreiheit</h2>
+                <p class="section__text">
+                    Die folgende Statistik zeigt, welche Fehler hinsichtlich der Barrierefreiheit am meisten auftreten auf Websiten. 
+                    Diese Daten wurden durch eine Studie des WebAim erhoben, indem eine Millionen der beliebtesten Websiten untersucht worden sind.
+                </p>
+                <canvas id="chart" style="width:100%;max-width:700px"></canvas>
+            </article>
+        </section>
+        <section class="section section--dark">
+            <div class="section__wrapper">
+                <h2 class="section__headline section__headline--center">Unsere Standorte</h2>
+                <ul class="tablist__nagivation">
+                    <li><button class="button button--full">Flensburg</button></li>
+                    <li><button class="button button--full button--secondary">Hamburg</button></li>
+                    <li><button class="button button--full button--secondary">Berlin</button></li>
+                </ul>
+                <ul class="tablist__list">
+                    <li class="tablist__list-item tablist__list-item--active">
+                        <h3>Standort: Flensburg</h3>
+                        <p>
+                            Minim nisi culpa fugiat nisi aliqua esse. 
+                            Qui aliquip sit mollit cillum proident incididunt dolore ex. 
+                            Culpa ex in veniam excepteur exercitation esse esse incididunt nulla non cillum eiusmod. 
+                            Deserunt laborum mollit mollit aliqua enim. Aute laborum est reprehenderit ipsum laboris est ea eiusmod. 
+                            Excepteur reprehenderit aliquip ex pariatur eu quis elit aliqua eu ex incididunt id duis.
+                        </p>
+                        <address>
+                            Musterstraße 41,
+                            24937 Flensburg
+                        </address>
+                    </li>
+                    <li class="tablist__list-item">
+                        <h3>Standort: Hamburg</h3>
+                        <p>
+                            Minim nisi culpa fugiat nisi aliqua esse. 
+                            Qui aliquip sit mollit cillum proident incididunt dolore ex. 
+                            Culpa ex in veniam excepteur exercitation esse esse incididunt nulla non cillum eiusmod. 
+                        </p>
+                        <address>
+                            Musterstraße 50,
+                            223344 Hamburg
+                        </address>
+                    </li>
+                    <li class="tablist__list-item">
+                        <h3>Standort: Berlin</h3>
+                        <p>
+                            Consequat nulla adipisicing dolor aliquip. 
+                            Enim sunt mollit eu proident fugiat. Elit consectetur laborum nisi laboris labore.
+                            Dolore id deserunt qui esse. Dolore deserunt id aliquip aliqua.
+                            Cupidatat laboris cupidatat tempor dolor ea velit aliqua est nisi nostrud do.
+                            Irure dolore consequat non dolor amet voluptate ea labore sunt elit. 
+                            Labore dolor Lorem est deserunt veniam commodo sit magna nostrud ea amet occaecat amet adipisicing.
+                        </p>
+                        <address>
+                            Musterstraße 10,
+                            443322 Berlin
+                        </address>
+                    </li>
+                </ul>
+            </div>
         </section>
     </main>
     <footer class="footer">
@@ -300,6 +312,8 @@
             <p class="footer-information__label">Diese Seite ist nicht barrierefrei.</p>
         </div>
     </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.js"></script>
+    <script type="module" src="src/js/components/chart.js"></script>
     <script type="module" src="src/js/components/disclosure.js"></script>
     <script type="module" src="src/js/components/navigation.js"></script>
     <script type="module" src="src/js/components/tablist.js"></script>

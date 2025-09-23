@@ -14,7 +14,7 @@
 }
 
 .button.button--secondary {
-    background-color: transparent;
+    background-color: var(--color-100);
     border: 2px solid var(--color-800);
     color: var(--color-800);
 }
